@@ -1,0 +1,64 @@
+{
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Pizza Palace",
+      "rating": 4.5,
+      "image": "https://plus.unsplash.com/premium_photo-1661883237884-263e8de8869b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmVzdHVyYW50fGVufDB8fDB8fHww",
+      "menu": [
+        { "id": 101, "name": "Margherita", "price": 199 },
+        { "id": 102, "name": "Pepperoni", "price": 249 },
+        { "id": 103, "name": "Farmhouse", "price": 349 },
+        { "id": 104, "name": "Cheese Burst", "price": 299 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Burger Hub",
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1723744910344-370bc4305972?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "menu": [
+        { "id": 201, "name": "Veg Burger", "price": 149 },
+        { "id": 202, "name": "Cheese Burger", "price": 179 },
+        { "id": 203, "name": "Crispy Chicken Burger", "price": 299 },
+        { "id": 204, "name": "Spicy Paneer Burger", "price": 199 },
+        { "id": 205, "name": "Cheese Burst", "price": 249 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Noodle Nest",
+      "rating": 4.1,
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "menu": [
+        { "id": 301, "name": "Veg Noogle", "price": 149 },
+        { "id": 302, "name": "Egg Noodle", "price": 179 },
+        { "id": 303, "name": "Paneer Noodle", "price": 199 },
+        { "id": 304, "name": "Chicken Noodle", "price": 249 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Taco Town",
+      "rating": 3.8,
+      "image": "https://images.unsplash.com/photo-1555992457-b8fefdd09069?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHJlc3R1cmFudHxlbnwwfHwwfHx8MA%3D%3D",
+      "menu": [
+        { "id": 401, "name": "Veg Taco", "price": 199 },
+        { "id": 402, "name": "Chicken Taco", "price": 249 },
+        { "id": 403, "name": "Cheese Taco", "price": 229 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Grill House",
+      "rating": 3.5,
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "menu": [
+        { "id": 501, "name": "Grilled Chicken", "price": 279 },
+        { "id": 502, "name": "Grilled Fish", "price": 249 },
+        { "id": 503, "name": "Peri Peri Chicken", "price": 349 },
+        { "id": 504, "name": "Chicken Steak", "price": 299 }
+      ]
+    }
+  ]
+}
